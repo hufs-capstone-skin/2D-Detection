@@ -1,0 +1,6 @@
+# Python 3.9+ 필수 (mediapipe 0.10.x가 3.8 미지원)
+opencv-python-headless>=4.8.0
+numpy>=1.24,<2.0          # numpy 2.x는 matplotlib ABI 충돌 → 1.x 고정
+mediapipe>=0.10.0
+ultralytics>=8.0.0
+huggingface_hub>=0.20.0

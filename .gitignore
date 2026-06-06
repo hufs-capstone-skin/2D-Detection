@@ -1,0 +1,26 @@
+# ===== 개인정보 / 데이터 (절대 커밋 금지) =====
+Evelab data/
+scripts/results/
+
+# ===== OS / 에디터 쓰레기 =====
+.DS_Store
+.claude/
+Thumbs.db
+desktop.ini
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ===== 모델 가중치 (용량 큰 것만, face_landmarker.task는 포함) =====
+*.pt
+*.pth
+*.onnx
+
+# ===== HuggingFace / 캐시 =====
+.cache/
